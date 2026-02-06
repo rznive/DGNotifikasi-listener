@@ -52,13 +52,13 @@ const parseBigText = (bigText) => {
   const nominal = parseInt(nominalMatch[1].replace(/\./g, ""), 10);
   const nominalText = `${angkaKeTeks(nominal)} rupiah`;
 
-  let source = "dompet digital";
+  let source = "Dompet Digital";
   const sourceMatch = text.match(/via\s([a-z]+)/i);
   if (sourceMatch) {
     source = sourceMatch[1].toLowerCase();
   }
 
-  return `pembayaran diterima sebesar ${nominalText} dari ${source}, terima kasih leng celeng`;
+  return `Pembayaran diterima sebesar ${nominalText} dari ${source}, Terimakasih`;
 };
 
 const addNotification = async (req, res) => {
